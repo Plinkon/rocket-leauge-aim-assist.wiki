@@ -3,6 +3,9 @@
 
 ![image](https://github.com/Plinkon/rocket-leauge-aim-assist/assets/104082154/fc0ea398-423f-4b94-b849-fd5a71ad9025)
 
+![image](https://github.com/Plinkon/rocket-leauge-aim-assist/assets/104082154/2f976de4-1235-4126-809c-739317bea115)
+
+
 2. Open RLAA
 
 ![image](https://github.com/Plinkon/rocket-leauge-aim-assist/assets/104082154/df43d08e-215c-4b92-9e5b-7ae1eea28635)
